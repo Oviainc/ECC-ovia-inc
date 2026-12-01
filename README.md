@@ -1,6 +1,30 @@
-> **Ovia Inc fork** — We maintain this fork of [affaan-m/ECC](https://github.com/affaan-m/ECC), an agent harness performance optimisation system: skills, instincts, memory, security, and research-first development for coding agents. **Story:** a harness decides what an agent can do all day without drifting — performance, memory, and security in one system is exactly the layer our fleet work depends on, and the layer our writing on guardrails keeps returning to. Upstream credit: affaan-m. License: MIT (see LICENSE). The upstream project is documented below.
+# Ovia Inc — ECC (fork of affaan-m/ECC)
 
----
+<img src="assets/hero.png" alt="Ovia Inc — ECC hero image from the upstream project assets, the agent harness operating system" width="100%"/>
+
+> **Ovia Inc fork.** We maintain this fork of [affaan-m/ECC](https://github.com/affaan-m/ECC), the agent harness performance optimisation system. OVIA additions are documentation only: this header (reference note, OVIA section, Story, French and Spanish editions). Upstream code and content are unchanged from the fork point, except where a later commit says so. All credit belongs to affaan-m and the upstream contributors. Licence: MIT (see LICENSE in this repository).
+
+## What this is
+
+ECC is a harness layer that sits over a coding agent and shapes how it works all day: a library of skills the agent can call, instincts (learned behaviours carried between sessions), memory, security checks, and a research-first development discipline. The repository ships the system itself plus longform and shorthand guides, in many languages, and a tooling site at ecc.tools. Where a plain agent starts every session from zero, ECC is an attempt to give it a standing working method: what to do first, what to remember, what to refuse, and how to check its own work.
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+We hold ECC on the harness shelf, beside our own agent-harness. The harness is the layer our fleet work depends on: it decides what an agent can do all day without drifting, and ECC is one of the most complete open attempts at that layer, with performance, memory and security treated as one system rather than three add-ons. The fit runs across our fields: AI agents first (harness design and evaluation), context engineering (skills and memory as portable context), and the security line (the harness as the place where guardrails actually hold).
+
+## Story
+
+ECC grew out of a simple observation about coding agents: the model is rarely the weak point; the working method around it is. Skills, instincts, memory and security checks, written down once and loaded every session, turn a stateless assistant into something closer to a practitioner with habits. We forked affaan-m/ECC for the collection because that argument is the same one our harness work makes, made independently and at greater length, and because the guides in this repository are a reference our own writing on guardrails keeps returning to. What we evaluate: how the instincts and memory layers persist across sessions, whether the security checks catch what they claim to catch, and how the skill library behaves when an agent works a long task without supervision.
+
+## Français
+
+Nous maintenons ce fork de [affaan-m/ECC](https://github.com/affaan-m/ECC), le système d'optimisation de performance des harnais d'agents: compétences, instincts, mémoire, sécurité et développement axé sur la recherche pour les agents de programmation. Nos ajouts sont documentaires seulement; le code amont est inchangé depuis le point de fork. OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines. Nous le gardons sur l'étagère des harnais: la couche qui décide ce qu'un agent peut faire toute la journée sans dériver. Licence: MIT; tout le crédit revient à affaan-m et aux contributeurs amont. Le projet amont publie ses propres éditions traduites, liées dans le corps ci-dessous.
+
+## Español
+
+Mantenemos este fork de [affaan-m/ECC](https://github.com/affaan-m/ECC), el sistema de optimización de rendimiento de arneses de agentes: habilidades, instintos, memoria, seguridad y desarrollo centrado en la investigación para agentes de programación. Nuestras adiciones son solo documentales; el código original no cambia desde el punto de fork. OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito. Lo conservamos en la estantería de arneses: la capa que decide qué puede hacer un agente durante todo el día sin desviarse. Licencia: MIT; todo el crédito es de affaan-m y de los colaboradores originales. El proyecto original publica sus propias ediciones traducidas, enlazadas en el cuerpo siguiente.
 
 <p align="center">
   <img src="assets/hero.png" alt="ECC - the agent harness operating system" width="100%" />
